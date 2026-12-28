@@ -1,10 +1,43 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <title>Anders Hamburgen</title>
-  </head>
-  <body>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anders Hamburgen</title>
+  <meta name="description" content="Anders Hamburgen, mechanical engineer. Posts about things I build, break and fix.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="contact-link" href="contact.html">Contact Me</a>
+    <a class="site-name" href="index.html"><img src="images/logo.svg" width="2741" height="295" alt="Anders Hamburgen"></a>
+    <form class="search" role="search" action="index.html">
+      <input type="search" name="q" placeholder="Search" aria-label="Search posts">
+      <button type="submit" aria-label="Search">
+        <svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="m12.2 12.2 5.3 5.3"/></svg>
+      </button>
+    </form>
+    <nav aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+    <main id="main">
     <h1>Hi, I'm Anders</h1>
-    <p>Mechanical Engineer</p>
-  </body>
+    <p class="intro">I'm a mechanical engineer. I write about things I build, break and fix.</p>
+    <h2 class="bar" id="posts-heading">All Posts</h2>
+    <p id="search-status" role="status"></p>
+    <p>No posts yet.</p>
+    <!-- Newest post first -->
+    <ul class="tiles" role="list"></ul>
+    </main>
+  <footer class="site-footer">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact Me</a>
+    <a href="https://www.linkedin.com/in/anders-hamburgen/">LinkedIn</a>
+  </footer>
+  <script src="search.js"></script>
+</body>
 </html>
